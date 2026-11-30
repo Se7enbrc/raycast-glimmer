@@ -23,7 +23,7 @@ repos:
         args: [--format, parsable, "-d", "{extends: default, rules: {line-length: disable, document-start: disable}}"]
 
   - repo: https://github.com/igorshubovych/markdownlint-cli
-    rev: v0.50.0
+    rev: v0.50.1
     hooks:
       - id: markdownlint
         language_version: 26.13.0
